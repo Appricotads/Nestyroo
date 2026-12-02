@@ -177,6 +177,7 @@ Often from birth until about 3 or 4 years old, depending on the type. A lightwei
 - [Buy now or wait for Black Friday?](/blog/pram-car-seat-black-friday-wait-or-buy-australia/)
 - [Cot buying guide](/blog/cot-buying-guide-australia/)
 - [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
+- [Baby sun and heat protection](/blog/baby-sun-and-heat-protection-australia/)
 
 Want more? Browse our [baby gear and nursery guides](/category/baby-gear-nursery/) and [pregnancy and newborn guides](/category/pregnancy-newborn/).
 

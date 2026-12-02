@@ -102,3 +102,6 @@ Only if you can pay it off on time. Late fees and missed payments can make it mo
 
 Want more? Browse our [savings tips](/category/savings-tips/) and [toddlers and kids guides](/category/toddlers-kids/).
 
+**Related guides:**
+- [Baby's first Christmas in Australia](/blog/babys-first-christmas-australia/)
+

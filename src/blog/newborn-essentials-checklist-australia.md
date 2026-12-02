@@ -155,6 +155,7 @@ Clothing, books and carriers are usually fine. For car seats, cots and prams, ch
 - [First-year baby budget](/blog/first-year-baby-budget-australia/)
 - [Hospital bag checklist](/blog/hospital-bag-checklist-australia/)
 - [How to save money on baby gear](/blog/save-money-on-baby-gear-australia/)
+- [Baby sun and heat protection](/blog/baby-sun-and-heat-protection-australia/)
 
 Want more? Browse our [pregnancy and newborn guides](/category/pregnancy-newborn/) and [baby gear and nursery guides](/category/baby-gear-nursery/).
 
