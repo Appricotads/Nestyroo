@@ -13,7 +13,7 @@ tags:
 
 *Last updated 3 November 2026.*
 
-The Click Frenzy 2026 Main Event ran from 27 to 30 October. If you're expecting, or buying for a baby or toddler, it's one of the big sale events for nursery gear and baby essentials. This guide explains how Click Frenzy works, how to prepare for the next big sale, and how to spot a real saving. The next major sale is Black Friday on 27 November.
+The Click Frenzy 2026 Main Event ran from 27 to 30 October. If you're expecting, or buying for a baby or toddler, it's one of the big sale events for nursery gear and [baby essentials](/blog/newborn-essentials-checklist-australia/). This guide explains how Click Frenzy works, how to prepare for the next big sale, and how to spot a real saving. The next major sale is Black Friday on 27 November.
 
 <h2 id="dates">Click Frenzy 2026 dates and what comes next</h2>
 

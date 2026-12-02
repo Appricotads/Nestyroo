@@ -101,5 +101,6 @@ For some products, yes. Track prices through the year and buy when it hits your 
 **Related guides:**
 - [How to save money on baby gear](/blog/save-money-on-baby-gear-australia/)
 - [Pram buying guide](/blog/pram-buying-guide-australia/)
+- [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
 
 Want more? Browse the [sales calendar](/category/sales-calendar/) and our [savings tips](/category/savings-tips/).

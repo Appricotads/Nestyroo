@@ -55,7 +55,7 @@ A high advertised rate often comes with conditions. Typical ones include:
 - **Growing your balance** each month.
 - **Introductory rates** that drop after a set period.
 
-Miss a condition in any month and you may only get the lower base rate. For a baby fund, that matters, because you might need to withdraw money for a pram or a hospital bill. If you expect to dip into the fund, a simpler account with a steady rate can suit you better than a bonus account with strict rules.
+Miss a condition in any month and you may only get the lower base rate. For a baby fund, that matters, because you might need to withdraw money for a [pram](/blog/pram-buying-guide-australia/) or a hospital bill. If you expect to dip into the fund, a simpler account with a steady rate can suit you better than a bonus account with strict rules.
 
 <h2 id="plan">A simple plan for a baby fund</h2>
 

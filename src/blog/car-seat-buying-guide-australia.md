@@ -129,5 +129,6 @@ Most have an expiry date set by the manufacturer. It's on the label, and you sho
 - [Buy now or wait for Black Friday?](/blog/pram-car-seat-black-friday-wait-or-buy-australia/)
 - [Cot buying guide](/blog/cot-buying-guide-australia/)
 - [Hospital bag checklist](/blog/hospital-bag-checklist-australia/)
+- [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
 
 Want more? Browse our [baby gear and nursery guides](/category/baby-gear-nursery/) and [pregnancy and newborn guides](/category/pregnancy-newborn/).

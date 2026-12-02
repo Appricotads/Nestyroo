@@ -104,5 +104,6 @@ They can be, if the seat is slip-resistant and level and the table is suitable. 
 - [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
 - [First-year baby budget](/blog/first-year-baby-budget-australia/)
 - [Baby registry checklist](/blog/baby-registry-checklist-australia/)
+- [Pram buying guide](/blog/pram-buying-guide-australia/)
 
 Looking for more? Browse our [baby gear and nursery guides](/category/baby-gear-nursery/) or [toddlers and kids guides](/category/toddlers-kids/).

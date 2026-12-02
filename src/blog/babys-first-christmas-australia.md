@@ -118,5 +118,6 @@ Popular ideas include a personalised Christmas tree decoration, a memory box, a 
 - [Baby and toddler Christmas gift guide](/blog/baby-toddler-christmas-gift-guide-australia-2026/)
 - [Christmas on a budget](/blog/christmas-on-a-budget-kids-australia/)
 - [Baby sun and heat protection](/blog/baby-sun-and-heat-protection-australia/)
+- [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
 
 Looking for more? Browse our [pregnancy and newborn guides](/category/pregnancy-newborn/).
