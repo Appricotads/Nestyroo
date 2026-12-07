@@ -80,6 +80,9 @@ If the price isn't lower than the best recent price, skip it. Good deals appear 
 
 <h2 id="faq">EOFY sales FAQ</h2>
 
+### What does EOFY sale mean?
+EOFY stands for end of financial year. Australia's financial year ends on 30 June, so retailers run EOFY sales in the weeks before it to clear stock and attract buyers. The sales are common for electronics, appliances and household items, and some baby gear is included. Compare prices before you buy, because not every EOFY discount is a real one.
+
 ### When do EOFY sales start in Australia?
 Some retailers start in May, but most of the main sales run from early to mid June until 30 June. Some extend into early July.
 
