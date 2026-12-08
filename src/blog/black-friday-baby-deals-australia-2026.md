@@ -3,51 +3,56 @@ layout: layouts/post.njk
 title: "Black Friday Baby Deals Australia 2026: Live Deals & Dates"
 image: /images/uploads/black-friday-baby-deals-australia-2026.jpg
 imageAlt: Parent comparing baby gear prices on a phone before the Black Friday sales
-description: "Black Friday is 27 November 2026. See which baby retailers have sales live, confirmed dates, and the safety checks before you buy a pram or car seat."
+description: "Black Friday 2026 has ended. See the baby offers Aussie retailers confirmed, when sales finished, and what to watch for at Boxing Day and beyond."
 date: 2026-11-04
 tags:
   - sales-calendar
   - baby-gear-nursery
 ---
 
-Black Friday baby deals in Australia are worth planning for, because prams, car seats and cots can swing by a lot of dollars during the November sales. A little preparation now helps you buy what you actually need, at a price you've checked, and avoid rushed purchases you regret later.
+Black Friday 2026 (Friday 27 November) and Cyber Monday (Monday 30 November) have now finished. This guide records what Australian retailers confirmed for baby and family shoppers, how the sales ran, and how to prepare for the next one. The next big sale is Boxing Day on Saturday 26 December, and we cover it in our [Boxing Day baby sales guide](/blog/boxing-day-baby-sales-australia-2026/).
 
-This guide covers the 2026 sale dates, which retailers have announced or started sales so far, how to tell a real discount from a fake one, and the safety checks to do before you add any baby gear to your cart. *Last updated 27 November 2026.*
+Baby deals in Australia are worth planning for, because prams, car seats and cots can swing by a lot of dollars during big sales. A little preparation helps you buy what you actually need, at a price you've checked, and avoid rushed purchases you regret later. This guide covers the 2026 sale dates, what retailers confirmed, how to tell a real discount from a fake one, and the safety checks to do before you add any baby gear to your cart. *Last updated 8 December 2026.*
 
-**In this guide:** [Sale dates](#sale-dates) · [What's confirmed so far](#so-far) · [Expected retailer timing](#timing) · [How to prepare](#prepare) · [What's worth waiting for](#worth-waiting) · [Safety checks](#safety) · [Fake discounts](#fake-discounts) · [Checklist](#checklist) · [FAQ](#faq)
+**In this guide:** [Sale dates](#sale-dates) · [What retailers confirmed](#so-far) · [How the sales ran](#timing) · [How to prepare](#prepare) · [What's worth waiting for](#worth-waiting) · [Safety checks](#safety) · [Fake discounts](#fake-discounts) · [Checklist](#checklist) · [FAQ](#faq)
 
 <h2 id="sale-dates">Black Friday 2026 dates</h2>
 
 | Event | Date |
 |---|---|
 | Click Frenzy Main Event (finished) | Tuesday 27 October to Friday 30 October 2026 |
-| Singles' Day | Wednesday 11 November 2026 |
-| Black Friday | Friday 27 November 2026 |
-| Small Business Saturday | Saturday 28 November 2026 |
-| Cyber Monday | Monday 30 November 2026 |
+| Singles' Day (finished) | Wednesday 11 November 2026 |
+| Black Friday (finished) | Friday 27 November 2026 |
+| Small Business Saturday (finished) | Saturday 28 November 2026 |
+| Cyber Monday (finished) | Monday 30 November 2026 |
 | Boxing Day | Saturday 26 December 2026 |
 
 - **Click Frenzy has already happened.** The 2026 Main Event ran earlier than last year, from 27 to 30 October. See our [Click Frenzy baby deals guide](/blog/click-frenzy-2026-baby-deals-guide/) for how it works.
-- **Black Friday now runs for days, not hours.** Many retailers start the week before and carry sales through to Cyber Monday, and several have already started, with more landing in the week before 27 November.
-- **Boxing Day is a second chance.** If you miss a deal in November, some items drop again after Christmas.
+- **Black Friday now runs for days, not hours.** In 2026 many retailers started the week before and carried their sales through to Cyber Monday.
+- **Boxing Day is a second chance.** If you missed a deal in November, some items drop again after Christmas. See our [Boxing Day baby sales guide](/blog/boxing-day-baby-sales-australia-2026/).
 
-<h2 id="so-far">What's confirmed so far (as of 27 November 2026)</h2>
+<h2 id="so-far">What retailers confirmed (as of 8 December 2026)</h2>
 
-We checked retailer pages and published sale news on 27 November. Here is what we could verify, and what we couldn't.
+During the sale we checked retailer pages and published sale news. Here is what we could verify, and what we couldn't. Most of these offers have now ended.
 
-- **Dates:** Black Friday is today, Friday 27 November, and Cyber Monday is Monday 30 November 2026.
-- **Target:** its [Black Friday page](https://www.target.com.au/black-friday) says its Main Event started on Monday 23 November, and most offers end at 11:59pm AEDT on Monday 30 November. Published baby offers include 25% off baby clothing and sleepwear (excluding Bonds), 50% off Baby Bonds (including clearance), buy one get one 50% off baby shoes, and 25% off baby dresses and baby swimwear. Toy offers include 20% off Fisher-Price and VTech (nursery equipment is excluded). It also lists Disney Bath Buckets (selected) at $19 each. It doesn't list pram, car seat or cot prices, and offers are while stocks last, with no rainchecks.
-- **Kmart:** its [Black Friday page](https://kmart.com.au/black-friday) says OnePass members got early online access from 8pm on Wednesday 25 November (AEDT), with the general sale from 8am on Thursday 26 November, online and in stores. Stock is limited, with no lay-by and no rainchecks, and offers can't be combined. We couldn't find baby product prices on the page.
-- **Big W:** its [2026 Black Friday announcement](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/big-w-s-2026-black-friday-sale.html) says offers started on 12 November and are valid until 9 December, with more deals on 19 November and another drop on 26 November. The prices it names are for tech and kitchen items, not baby gear. Lay-by is available on Black Friday deals (terms apply), and its Price Match Promise doesn't cover online purchases.
-- **Myer:** its [Black Friday page](https://www.myer.com.au/content/black-friday) says the sale starts on Friday 27 November and finishes on Cyber Monday, online and in its stores, with no MYER one membership needed. It links to a Kids' Sale and a Toy Sale, but we couldn't find specific baby offers or prices.
-- **Amazon Australia:** [Tom's Guide](https://www.tomsguide.com/au/deals/amazon-black-friday-deals-au) reported its sale runs from 17 November to 11:59pm AEDT on 30 November. We couldn't find an announcement from Amazon itself, so treat these dates as reported, not confirmed.
-- **Baby specialists:** Click Frenzy's [Black Friday tracker](https://www.clickfrenzy.com.au/black-friday) listed several baby sales as live when we checked on 23 November (table below). We couldn't re-check it today, and we couldn't find end dates or specific pram or cot prices from any of them.
+- **Dates:** Black Friday was Friday 27 November and Cyber Monday was Monday 30 November 2026.
+- **Target:** its [Black Friday page](https://www.target.com.au/black-friday) said its Main Event started on Monday 23 November, and most offers ended at 11:59pm AEDT on Monday 30 November. Published baby offers included 25% off baby clothing and sleepwear (excluding Bonds), 50% off Baby Bonds (including clearance), buy one get one 50% off baby shoes, and 25% off baby dresses and baby swimwear. Toy offers included 20% off Fisher-Price and VTech (nursery equipment was excluded). It also listed Disney Bath Buckets (selected) at $19 each. It didn't list pram, car seat or cot prices, and offers were while stocks lasted, with no rainchecks.
+- **Kmart:** its [Black Friday page](https://kmart.com.au/black-friday) said OnePass members got early online access from 8pm on Wednesday 25 November (AEDT), with the general sale from 8am on Thursday 26 November, online and in stores. Stock was limited, with no lay-by and no rainchecks, and offers couldn't be combined. We couldn't find baby product prices on the page.
+- **Big W:** its [2026 Black Friday announcement](https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/big-w-s-2026-black-friday-sale.html) said offers started on 12 November and are valid until 9 December, with more deals on 19 November and another drop on 26 November. The prices it named were for tech and kitchen items, not baby gear. Lay-by was available on Black Friday deals (terms apply), and its Price Match Promise didn't cover online purchases. Some offers may still be on until 9 December, so check its site.
+- **Myer:** its [Black Friday page](https://www.myer.com.au/content/black-friday) said the sale started on Friday 27 November and finished on Cyber Monday, online and in its stores. It linked to a Kids' Sale and a Toy Sale, but we couldn't find specific baby offers or prices.
+- **Amazon Australia:** [Tom's Guide](https://www.tomsguide.com/au/deals/amazon-black-friday-deals-au) reported its sale ran from 17 November to 11:59pm AEDT on 30 November. We couldn't find an announcement from Amazon itself, so treat these dates as reported, not confirmed.
+- **Baby specialists:** Click Frenzy's [Black Friday tracker](https://www.clickfrenzy.com.au/black-friday) listed several baby sales as live when we checked on 23 November (table below). We haven't re-checked them since, and we couldn't find end dates or specific pram or cot prices from any of them.
 
-### Baby sales reported live (as listed on 23 November)
+**What the 2026 sales showed:**
+- The baby offers retailers published were mostly on clothing, shoes and toys.
+- We couldn't find verified Black Friday prices on prams, car seats or cots from any retailer.
+- Most offers ended on Cyber Monday, 30 November, though Big W's run until 9 December.
+
+### Baby sales reported live (as listed on 23 November; not re-checked since)
 
 | Retailer | Offer as listed | What we couldn't verify |
 |---|---|---|
-| Baby Village | 40% off car seats | Which seats are included; end date |
+| Baby Village | 40% off car seats | Which seats were included; end date |
 | Baby Bunting | Cyber Month Black Friday Sale | We couldn't open its sale page, so we haven't confirmed the discounts, products or end date |
 | Baby Kingdom | Bonus gifts with purchase, code BLACK | Which products; end date |
 | Mumilk | 20% off all breast pumps, code BFCM2026 | End date |
@@ -55,21 +60,21 @@ We checked retailer pages and published sale news on 27 November. Here is what w
 
 Sale tracker listings are not retailer announcements, so check the retailer's own page for the product, price and end date before you buy. For car seats, also check the model meets the Australian standard (AS/NZS 1754) before you compare prices.
 
-**Not confirmed:** we haven't verified Black Friday prices on prams, car seats or cots from any retailer. We won't list a specific baby deal here until a retailer has published the product, price and end date. Many "early Black Friday" lists online are last year's prices.
+**Not confirmed:** we haven't verified Black Friday prices on prams, car seats or cots from any retailer, so we haven't listed any. Many "early Black Friday" lists online are last year's prices.
 
-<h2 id="timing">When retailers start (confirmed, reported and expected)</h2>
+<h2 id="timing">How the sales ran (confirmed, reported and estimated)</h2>
 
-| Retailer | Start | Status |
+| Retailer | Dates | Status |
 |---|---|---|
 | Big W | Early offers from 12 November; more deals 19 and 26 November; offers valid to 9 December | Confirmed by Big W |
-| Target | Main Event from 23 November; most offers end 30 November | Confirmed on Target's Black Friday page |
+| Target | Main Event from 23 November; most offers ended 30 November | Confirmed on Target's Black Friday page |
 | Kmart | OnePass early access 8pm Wed 25 November; everyone from 8am Thursday 26 November | Confirmed on Kmart's Black Friday page |
 | Myer | Friday 27 November to Cyber Monday | Confirmed on Myer's Black Friday page |
 | Amazon Australia | 17 November to 30 November | Reported by Tom's Guide; not confirmed by Amazon |
 | David Jones | From about Wednesday 25 November | Estimated from previous years |
 | Baby Bunting and other baby specialists | Sales listed as live; end dates not published | Check their sites |
 
-Check each retailer's own website for the real dates. Individual sales can last a week or more.
+Check each retailer's own website for current offers. The next big sale is Boxing Day.
 
 <h2 id="prepare">How to prepare for Black Friday baby deals</h2>
 
@@ -127,18 +132,21 @@ Price matters, but it comes second to safety. In Australia, some baby and nurser
 - Target price set for each item
 - Safety standard and recall check done for prams, cots and car seats
 - Delivery cost and returns policy compared
-- Sale dates in your calendar: 11 Nov, 27 Nov, 30 Nov, 26 Dec
+- Next sale dates in your calendar: Boxing Day (26 Dec 2026), then EOFY (June 2027)
 
 <h2 id="faq">Frequently asked questions</h2>
 
-### When is Black Friday 2026 in Australia?
-Black Friday is Friday 27 November 2026, and Cyber Monday is Monday 30 November 2026. Many retailers begin their sales earlier in the week, and some run deals through the weekend.
+### When was Black Friday 2026 in Australia?
+Black Friday was Friday 27 November 2026, and Cyber Monday was Monday 30 November 2026. Many retailers began their sales earlier in the week, and some ran deals through the weekend. The next big sale is Boxing Day on Saturday 26 December 2026.
 
 ### When was Click Frenzy 2026?
 Click Frenzy's Main Event ran from Tuesday 27 October to Friday 30 October 2026, earlier than in 2025, when it ran in mid-November.
 
-### Have any retailers announced Black Friday baby deals yet?
-Yes, but mostly as percentage offers on clothing, shoes and toys, not on big baby gear. Target has published 25% off baby clothing and sleepwear, 50% off Baby Bonds and buy one get one 50% off baby shoes. Big W, Kmart and Myer have confirmed their dates, but we couldn't verify pram, car seat or cot prices from any retailer on 27 November. Baby retailers including Baby Village and Baby Bunting have sales listed, but we couldn't verify products, prices or end dates. We'll add confirmed deals here as they're published.
+### Which baby deals did retailers confirm for Black Friday 2026?
+Mostly percentage offers on clothing, shoes and toys, not big baby gear. Target published 25% off baby clothing and sleepwear, 50% off Baby Bonds and buy one get one 50% off baby shoes. Big W, Kmart and Myer confirmed their dates, but we couldn't verify pram, car seat or cot prices from any retailer. Baby retailers including Baby Village and Baby Bunting had sales listed, but we couldn't verify products, prices or end dates.
+
+### When is the next baby sale in Australia?
+Boxing Day, Saturday 26 December 2026, is next, and some retailers start earlier. See our [Boxing Day baby sales guide](/blog/boxing-day-baby-sales-australia-2026/). After that, many retailers run January stocktake sales, and EOFY sales follow in June.
 
 ### Is Black Friday a good time to buy a pram or car seat?
 It can be, if it's a planned purchase and you've checked the model and its safety standard in advance. Compare the sale price with your recorded price history, and check the delivery and returns terms.
@@ -152,9 +160,10 @@ Only if the price per nappy beats what you normally pay and your baby will use t
 ---
 
 **Related guides:**
-- [Pram or car seat: buy now or wait for Black Friday?](/blog/pram-car-seat-black-friday-wait-or-buy-australia/)
+- [Boxing Day baby sales Australia 2026](/blog/boxing-day-baby-sales-australia-2026/)
+- [Cyber Monday baby deals Australia 2026](/blog/cyber-monday-baby-deals-australia-2026/)
+- [Pram or car seat: buy now or wait for a sale?](/blog/pram-car-seat-black-friday-wait-or-buy-australia/)
 - [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
 - [How to save money on baby gear](/blog/save-money-on-baby-gear-australia/)
 
-Looking for more? Browse our [baby gear and nursery guides](/category/baby-gear-nursery/) or the full [sales calendar](/category/sales-calendar/). We'll update this guide as retailers announce their Black Friday sales.
-
+Looking for more? Browse our [baby gear and nursery guides](/category/baby-gear-nursery/) or the full [sales calendar](/category/sales-calendar/). The next sale to plan for is [Boxing Day](/blog/boxing-day-baby-sales-australia-2026/).
