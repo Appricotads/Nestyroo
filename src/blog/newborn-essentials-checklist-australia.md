@@ -3,14 +3,14 @@ layout: layouts/post.njk
 title: "Newborn Essentials Checklist Australia: What You Need for a Baby"
 image: /images/uploads/newborn-essentials-checklist-australia.png
 imageAlt: Folded newborn clothes, a muslin wrap and a hospital bag laid out on a bed
-description: A newborn essentials checklist for Australian parents. What you really need, what can wait, and the safety checks before you buy.
+description: "Newborn essentials checklist for Aussie parents: baby essentials you really need, what can wait, and the safety checks to do before you buy."
 date: 2026-11-13
 tags:
   - pregnancy-newborn
   - baby-gear-nursery
 ---
 
-*Last updated 13 November 2026.*
+*Last updated 11 December 2026.*
 
 What do you really need for a newborn? This baby essentials checklist covers the things you need before bub arrives, what can wait, and what to check for safety. It's organised by sleep, clothing, nappies, feeding and getting around, so you can buy what you need and skip what you don't.
 
@@ -85,7 +85,7 @@ Feeding needs differ from family to family. Ask your midwife or child health nur
 - **Pram or stroller.** Prams and strollers must meet the mandatory Australian safety standard. Check that the model suits your car boot and your home. See our [pram buying guide](/blog/pram-buying-guide-australia/).
 - **Baby carrier**, which can be useful for hands-free time at home.
 
-Not sure whether to buy now or wait for the sales? See our guide on whether to [buy a pram or car seat now or wait for Black Friday](/blog/pram-car-seat-black-friday-wait-or-buy-australia/).
+Not sure whether to buy now or wait for a sale? See our guide on whether to [buy a pram or car seat now or wait for a sale](/blog/pram-car-seat-black-friday-wait-or-buy-australia/), or check the dates in our [baby sales calendar](/blog/baby-sales-calendar-australia-2027/).
 
 <h2 id="can-wait">What can wait</h2>
 
@@ -109,11 +109,11 @@ Check your hospital's own list, then pack a few items for the baby. Our full [ho
 <h2 id="saving">How to save money on baby gear</h2>
 
 - **Borrow or buy second-hand** for items with no safety risk, such as clothing, books and carriers. Don't buy a second-hand car seat unless you know its full history.
-- **Wait for the big sales.** Black Friday on 27 November 2026 and Boxing Day on 26 December are good times to buy bigger items, if the price is a real discount.
+- **Wait for the big sales, if your due date allows.** Boxing Day on 26 December 2026 and EOFY in June are common times to buy bigger items, if the price is a real discount. See our [baby sales calendar](/blog/baby-sales-calendar-australia-2027/) for the 2027 dates, and don't wait for a sale for safety items you need before the birth.
 - **Track prices first.** Note the price at two or three retailers so you can spot a fake discount. Our [guide to saving money on baby gear](/blog/save-money-on-baby-gear-australia/) has more tips.
 - **Ask for what you need.** Baby showers and family gifts are a good time to ask for the bigger items.
 
-<h2 id="checklist">Newborn checklist</h2>
+<h2 id="checklist">Newborn baby checklist</h2>
 
 - [ ] Cot or bassinet with a firm, fitted mattress
 - [ ] Fitted sheets and wraps
@@ -129,6 +129,12 @@ Check your hospital's own list, then pack a few items for the baby. Our full [ho
 
 ### What do I really need for a newborn?
 A safe sleep space, a car seat, clothes, nappies, feeding supplies and a way to get around. Everything else can wait.
+
+### What are the essential items for a newborn?
+A safe place to sleep, an approved car seat or capsule, a few clothes in two sizes, nappies and wipes, feeding supplies that suit your plan, and a way to get around. See the [short list above](#must-haves).
+
+### What do I need for a newborn in an Australian summer?
+Lightweight, breathable clothing and a hat are the basics. For how to keep a baby safe in the sun and heat, see our [baby sun and heat protection guide](/blog/baby-sun-and-heat-protection-australia/).
 
 ### What are the baby must-haves?
 The must-haves are the safety items and the basics: a cot or bassinet that meets the standard, an approved car seat or capsule, a few clothes in two sizes, nappies and wipes, and feeding supplies that suit your plan.
@@ -158,6 +164,7 @@ Clothing, books and carriers are usually fine. For car seats, cots and prams, ch
 - [Baby sun and heat protection](/blog/baby-sun-and-heat-protection-australia/)
 - [Baby shopping list: what to buy and when](/blog/baby-shopping-list-australia-what-to-buy-and-when/)
 - [Baby registry checklist](/blog/baby-registry-checklist-australia/)
+- [Baby sales calendar Australia 2027](/blog/baby-sales-calendar-australia-2027/)
 
 Want more? Browse our [pregnancy and newborn guides](/category/pregnancy-newborn/) and [baby gear and nursery guides](/category/baby-gear-nursery/).
 

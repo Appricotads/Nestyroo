@@ -89,6 +89,12 @@ Some retailers start in May, but most of the main sales run from early to mid Ju
 ### When is the end of financial year in Australia?
 30 June each year. In 2027 it falls on a Wednesday.
 
+### When was EOFY 2026?
+The 2026 financial year ended on Tuesday 30 June 2026. This guide covers the next EOFY sales, which lead up to Wednesday 30 June 2027.
+
+### Is a mid-year sale the same as an EOFY sale?
+Not always. "Mid-year" and "half-yearly" are names some retailers use for sales around June and July. They can overlap with EOFY, and the dates vary by retailer, so check each retailer's own page. See our [baby sales calendar](/blog/baby-sales-calendar-australia-2027/) for the main dates.
+
 ### Are EOFY sales worth it?
 They can be, if the discount is genuine and you needed the item anyway. Compare against recent prices rather than the "was" price.
 
@@ -105,5 +111,6 @@ For some products, yes. Track prices through the year and buy when it hits your 
 - [How to save money on baby gear](/blog/save-money-on-baby-gear-australia/)
 - [Pram buying guide](/blog/pram-buying-guide-australia/)
 - [Newborn and baby essentials checklist](/blog/newborn-essentials-checklist-australia/)
+- [Baby sales calendar Australia 2027](/blog/baby-sales-calendar-australia-2027/)
 
 Want more? Browse the [sales calendar](/category/sales-calendar/) and our [savings tips](/category/savings-tips/).
